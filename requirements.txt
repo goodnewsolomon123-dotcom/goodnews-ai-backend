@@ -1,0 +1,9 @@
+unsloth
+torch
+transformers
+accelerate
+bitsandbytes
+fastapi
+uvicorn
+pydantic
+huggingface_hub
